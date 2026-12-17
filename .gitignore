@@ -11,6 +11,7 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+.env
 
 # OS
 .DS_Store
